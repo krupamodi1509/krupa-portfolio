@@ -742,6 +742,7 @@
                 <div class="buttons">
                     <a href="#projects" class="btn">Explore My Projects ↗</a>
                     <a href="#contact" class="btn secondary">Get In Touch</a>
+                    <a href="{{ asset('Krupa_Modi_Resume.pdf') }}" class="btn secondary" download>Download My Resume ↓</a>
                 </div>
 
             </div>
