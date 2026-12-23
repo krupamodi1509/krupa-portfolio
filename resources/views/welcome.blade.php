@@ -379,42 +379,195 @@
             font-size: 11px;
             color: #f4cf8a;
         }
+/* Professional Journey */
 
-        /* Experience */
+.journey-heading {
+    margin-bottom: 45px;
+}
 
-        .timeline {
-            max-width: 750px;
-            border-left: 1px solid #57418b;
-            margin-left: 8px;
-            padding-left: 30px;
-        }
+.journey-subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
 
-        .timeline-item {
-            position: relative;
-            margin-bottom: 35px;
-        }
+.journey-group-title {
+    font-size: 23px;
+    margin: 45px 0 25px;
+    letter-spacing: -.5px;
+}
 
-        .timeline-item::before {
-            content: "";
-            position: absolute;
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            background: var(--purple);
-            left: -36px;
-            top: 9px;
-            box-shadow: 0 0 15px var(--purple);
-        }
+.timeline {
+    max-width: 900px;
+    border-left: 1px solid rgba(167,139,250,.45);
+    margin-left: 9px;
+    padding-left: 32px;
+}
 
-        .timeline-item h3 {
-            font-size: 18px;
-        }
+.timeline-item {
+    position: relative;
+    margin-bottom: 28px;
+    padding: 25px 28px;
+    background: linear-gradient(145deg, #151b2a, #0e1320);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: .35s ease;
+}
 
-        .timeline-item p {
-            color: var(--muted);
-            font-size: 14px;
-            margin-top: 6px;
-        }
+.timeline-item:hover {
+    transform: translateX(5px);
+    border-color: var(--purple);
+    box-shadow: 0 12px 35px rgba(139,92,246,.10);
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--purple);
+    left: -39px;
+    top: 32px;
+    box-shadow: 0 0 15px var(--purple);
+}
+
+.timeline-date {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    margin-bottom: 9px;
+}
+
+.timeline-item h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.timeline-company {
+    color: var(--purple);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.timeline-item ul {
+    padding-left: 19px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.timeline-item li {
+    padding: 4px 0;
+}
+
+.journey-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 17px;
+}
+
+.journey-tags span {
+    font-size: 10px;
+    color: #c4b5fd;
+    background: rgba(167,139,250,.09);
+    border: 1px solid rgba(167,139,250,.12);
+    padding: 5px 10px;
+    border-radius: 30px;
+}
+
+.journey-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.journey-project-card {
+    background: linear-gradient(145deg, #151b2a, #0e1320);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    transition: .35s ease;
+}
+
+.journey-project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--purple);
+}
+
+.journey-project-card .project-number {
+    color: var(--purple);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.journey-project-card h4 {
+    font-size: 16px;
+    margin: 12px 0 8px;
+}
+
+.journey-project-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.education-card {
+    background: linear-gradient(145deg, #171d30, #101521);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    transition: .3s ease;
+}
+
+.education-card:hover {
+    border-color: var(--purple);
+    transform: translateY(-5px);
+}
+
+.education-card .education-year {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.education-card h3 {
+    font-size: 17px;
+    margin: 12px 0 8px;
+}
+
+.education-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .timeline {
+        padding-left: 23px;
+    }
+
+    .timeline-item {
+        padding: 20px;
+    }
+
+    .timeline-item::before {
+        left: -30px;
+    }
+
+    .journey-project-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
 
         /* Contact */
 
@@ -761,38 +914,230 @@
         </div>
     </section>
 
-    <section id="experience">
-        <div class="container reveal">
+   <section id="experience">
+    <div class="container reveal">
 
-            <div class="section-label">04 / Professional Journey</div>
-            <h2 class="section-title">Experience & Education</h2>
+        <div class="section-label">04 / Professional Journey</div>
+        <h2 class="section-title">Experience & Education</h2>
 
-            <p class="section-description">
-                My professional development journey.
-            </p>
+        <p class="section-description">
+            My professional journey in backend development, Shopify
+            applications and building practical software solutions.
+        </p>
 
-            <div class="timeline">
+        <!-- Professional Experience -->
 
-                <div class="timeline-item">
-                    <h3>Software Development Experience</h3>
-                    <p>
-                        Professional experience across backend development,
-                        PHP, Laravel, Shopify applications, APIs and
-                        e-commerce solutions.
-                    </p>
+        <h3 class="journey-group-title">Professional Experience</h3>
+
+        <div class="timeline">
+
+            <article class="timeline-item">
+                <span class="timeline-date">JUN 2025 — MAR 2026</span>
+                <h3>Shopify Laravel Developer</h3>
+                <div class="timeline-company">
+                    Setubridge Technolab · Ahmedabad, India
                 </div>
 
-                <div class="timeline-item">
-                    <h3>Bachelor's Degree – Computer Engineering</h3>
-                    <p>
-                        Gujarat Technological University, India.
-                    </p>
+                <ul>
+                    <li>Designed, developed and maintained Laravel backend applications and custom Shopify apps for e-commerce requirements.</li>
+                    <li>Built Shopify solutions using Admin API, Storefront API, Liquid and Dawn theme customization.</li>
+                    <li>Developed REST APIs and integrations for payment gateways, shipping providers, CRM systems and automation workflows.</li>
+                    <li>Created custom Shopify apps including Age Verification, Coming Soon Product, Request a Quote, Prescription Eye Lens and Estimate Delivery Date.</li>
+                    <li>Worked on database optimization, caching, queue management and Laravel application performance.</li>
+                </ul>
+
+                <div class="journey-tags">
+                    <span>PHP</span>
+                    <span>Laravel</span>
+                    <span>Shopify</span>
+                    <span>REST APIs</span>
+                    <span>MySQL</span>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <span class="timeline-date">NOV 2022 — JUN 2025</span>
+                <h3>PHP Laravel Developer</h3>
+                <div class="timeline-company">
+                    Ruling Growth Venture · Gandhinagar, India
                 </div>
 
-            </div>
+                <ul>
+                    <li>Developed and maintained web applications using PHP, Laravel, MySQL, JavaScript, AJAX, HTML5, CSS3 and Bootstrap.</li>
+                    <li>Designed REST APIs and backend services for web and Flutter mobile applications.</li>
+                    <li>Built custom CRM systems, business management applications and workflow automation solutions.</li>
+                    <li>Integrated payment gateways, notification systems and third-party APIs.</li>
+                    <li>Worked on debugging, testing, application security and performance improvements.</li>
+                </ul>
+
+                <div class="journey-tags">
+                    <span>PHP</span>
+                    <span>Laravel</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                    <span>Flutter APIs</span>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <span class="timeline-date">MAR 2021 — OCT 2022</span>
+                <h3>Core PHP Developer</h3>
+                <div class="timeline-company">
+                    Rebirth Webonetix · Visnagar, India
+                </div>
+
+                <ul>
+                    <li>Developed dynamic web applications using Core PHP, MySQL, HTML5, CSS3, JavaScript, jQuery and AJAX.</li>
+                    <li>Created reusable backend modules and database-driven business solutions using MVC architecture.</li>
+                    <li>Designed and optimized MySQL databases, SQL queries, stored procedures and backend logic.</li>
+                    <li>Worked on third-party API integrations, payment integrations, debugging, testing and application maintenance.</li>
+                </ul>
+
+                <div class="journey-tags">
+                    <span>Core PHP</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                    <span>jQuery</span>
+                    <span>MVC</span>
+                </div>
+            </article>
+
         </div>
-    </section>
 
+        <!-- Technical Projects -->
+
+        <h3 class="journey-group-title">Selected Technical Projects</h3>
+
+        <div class="journey-project-grid">
+
+            <article class="journey-project-card">
+                <div class="project-number">PROJECT 01</div>
+                <h4>Request a Quote Shopify App</h4>
+                <p>
+                    Developed a custom Shopify application using Laravel,
+                    PHP, Shopify Admin API and REST APIs for merchant
+                    quote management and product-based request workflows.
+                </p>
+                <div class="journey-tags">
+                    <span>Laravel</span>
+                    <span>Shopify API</span>
+                    <span>PHP</span>
+                </div>
+            </article>
+
+            <article class="journey-project-card">
+                <div class="project-number">PROJECT 02</div>
+                <h4>Age Verification Shopify App</h4>
+                <p>
+                    Built a configurable age-verification solution with
+                    merchant settings, validation rules and Shopify
+                    storefront theme integration.
+                </p>
+                <div class="journey-tags">
+                    <span>Laravel</span>
+                    <span>Shopify</span>
+                    <span>Liquid</span>
+                </div>
+            </article>
+
+            <article class="journey-project-card">
+                <div class="project-number">PROJECT 03</div>
+                <h4>Prescription Eye Lens Shopify App</h4>
+                <p>
+                    Developed product customization features for eyewear
+                    stores, managing prescription data through Laravel
+                    backend services and Shopify storefront integration.
+                </p>
+                <div class="journey-tags">
+                    <span>PHP</span>
+                    <span>Laravel</span>
+                    <span>Shopify API</span>
+                </div>
+            </article>
+
+            <article class="journey-project-card">
+                <div class="project-number">PROJECT 04</div>
+                <h4>Estimate Delivery Date Shopify App</h4>
+                <p>
+                    Built delivery-date calculation and scheduling
+                    features using Laravel, Shopify APIs, shipping
+                    logic and merchant configuration settings.
+                </p>
+                <div class="journey-tags">
+                    <span>Laravel</span>
+                    <span>REST APIs</span>
+                    <span>Shopify</span>
+                </div>
+            </article>
+
+            <article class="journey-project-card">
+                <div class="project-number">PROJECT 05</div>
+                <h4>Laravel CRM & Business Management System</h4>
+                <p>
+                    Developed CRM modules for customer management,
+                    reporting, user administration, role-based access,
+                    REST APIs and MySQL database solutions.
+                </p>
+                <div class="journey-tags">
+                    <span>Laravel</span>
+                    <span>MySQL</span>
+                    <span>Authentication</span>
+                </div>
+            </article>
+
+            <article class="journey-project-card">
+                <div class="project-number">PROJECT 06</div>
+                <h4>Flutter Backend APIs</h4>
+                <p>
+                    Developed Laravel REST APIs for Flutter applications,
+                    including authentication, user management, MySQL
+                    data services and third-party integrations.
+                </p>
+                <div class="journey-tags">
+                    <span>Laravel</span>
+                    <span>Flutter</span>
+                    <span>REST APIs</span>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Education -->
+
+        <h3 class="journey-group-title">Education</h3>
+
+        <div class="education-grid">
+
+            <article class="education-card">
+                <span class="education-year">JUNE 2019</span>
+                <h3>Bachelor in Computer Engineering</h3>
+                <p>
+                    Sankalchand Patel College of Engineering<br>
+                    Visnagar, Gujarat, India
+                </p>
+                <div class="journey-tags">
+                    <span>Bachelor's Degree</span>
+                    <span>Computer Engineering</span>
+                </div>
+            </article>
+
+            <article class="education-card">
+                <span class="education-year">JUNE 2016</span>
+                <h3>Diploma in Computer Engineering</h3>
+                <p>
+                    Swami Sachchidanand Polytechnic College<br>
+                    Visnagar, Gujarat, India
+                </p>
+                <div class="journey-tags">
+                    <span>Diploma</span>
+                    <span>Computer Engineering</span>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
     <section id="contact">
         <div class="container reveal">
 
